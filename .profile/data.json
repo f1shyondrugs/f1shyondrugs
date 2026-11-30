@@ -1,17 +1,17 @@
 {
- "key": "476b9280",
+ "key": "9f2a8178",
  "stars": 64,
- "contributions": 1464,
+ "contributions": 1459,
  "repos": 35,
  "followers": 15,
  "languages": [
   [
    "TypeScript",
-   9737120
+   9874933
   ],
   [
    "JavaScript",
-   2519433
+   2521249
   ],
   [
    "Python",
@@ -31,7 +31,7 @@
   ],
   [
    "CSS",
-   256276
+   256430
   ]
  ],
  "days": [
@@ -113,9 +113,13 @@
    {
     "c": 1,
     "day": 29,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 30,
     "today": true
    },
-   null,
    null,
    null,
    null,
