@@ -1,8 +1,8 @@
 {
- "key": "5a0590c9",
+ "key": "8374235f",
  "stars": 64,
- "contributions": 1516,
- "repos": 35,
+ "contributions": 1518,
+ "repos": 36,
  "followers": 15,
  "languages": [
   [
@@ -131,7 +131,7 @@
     "today": false
    },
    {
-    "c": 9,
+    "c": 11,
     "day": 3,
     "today": true
    },
@@ -512,6 +512,15 @@
    "fork": false,
    "stars": 1,
    "language": "Python",
+   "topics": []
+  },
+  {
+   "name": "jellyfin-desktop",
+   "url": "https://github.com/f1shyondrugs/jellyfin-desktop",
+   "text": "Jellyfin Desktop Client",
+   "fork": true,
+   "stars": 0,
+   "language": "C++",
    "topics": []
   },
   {
