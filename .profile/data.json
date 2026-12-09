@@ -1,8 +1,8 @@
 {
- "key": "867c49b9",
+ "key": "cd584a39",
  "stars": 67,
- "contributions": 1638,
- "repos": 36,
+ "contributions": 1639,
+ "repos": 37,
  "followers": 15,
  "languages": [
   [
@@ -15,7 +15,7 @@
   ],
   [
    "Python",
-   1158430
+   1581641
   ],
   [
    "Lua",
@@ -126,7 +126,7 @@
     "today": false
    },
    {
-    "c": 23,
+    "c": 24,
     "day": 9,
     "today": true
    },
@@ -509,6 +509,20 @@
    "stars": 1,
    "language": "Python",
    "topics": []
+  },
+  {
+   "name": "metis-discord-bots",
+   "url": "https://github.com/f1shyondrugs/metis-discord-bots",
+   "text": "Discord bots for the Metis community – invite tracking, Computer-Use styled welcome & boost cards, moderation & tickets",
+   "fork": false,
+   "stars": 0,
+   "language": "Python",
+   "topics": [
+    "discord-bot",
+    "discord-py",
+    "metis",
+    "python"
+   ]
   },
   {
    "name": "jellyfin-desktop",
