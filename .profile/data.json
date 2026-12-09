@@ -1,6 +1,6 @@
 {
- "key": "fcb9dc92",
- "stars": 66,
+ "key": "867c49b9",
+ "stars": 67,
  "contributions": 1638,
  "repos": 36,
  "followers": 15,
@@ -11,7 +11,7 @@
   ],
   [
    "JavaScript",
-   2739103
+   2739510
   ],
   [
    "Python",
@@ -154,7 +154,7 @@
    "url": "https://github.com/f1shyondrugs/metis",
    "text": "A private, self-hosted workspace for AI agents with tools, memory, browser control, MCP servers and multi-provider support.",
    "fork": false,
-   "stars": 10,
+   "stars": 11,
    "language": "TypeScript",
    "topics": [
     "ai",
@@ -219,20 +219,11 @@
  ],
  "all": [
   {
-   "name": "BlueProtocol-Autofarm",
-   "url": "https://github.com/f1shyondrugs/BlueProtocol-Autofarm",
-   "text": "Autofarm for various things (for now only fishing lol)",
-   "fork": false,
-   "stars": 11,
-   "language": "Python",
-   "topics": []
-  },
-  {
    "name": "metis",
    "url": "https://github.com/f1shyondrugs/metis",
    "text": "A private, self-hosted workspace for AI agents with tools, memory, browser control, MCP servers and multi-provider support.",
    "fork": false,
-   "stars": 10,
+   "stars": 11,
    "language": "TypeScript",
    "topics": [
     "ai",
@@ -246,6 +237,15 @@
     "self-hosted",
     "typescript"
    ]
+  },
+  {
+   "name": "BlueProtocol-Autofarm",
+   "url": "https://github.com/f1shyondrugs/BlueProtocol-Autofarm",
+   "text": "Autofarm for various things (for now only fishing lol)",
+   "fork": false,
+   "stars": 11,
+   "language": "Python",
+   "topics": []
   },
   {
    "name": "After-Effects-AutoCaptions",
