@@ -1,7 +1,7 @@
 {
- "key": "15dcca93",
+ "key": "382bdadc",
  "stars": 69,
- "contributions": 1749,
+ "contributions": 1752,
  "repos": 37,
  "followers": 15,
  "languages": [
@@ -138,14 +138,18 @@
    {
     "c": 13,
     "day": 11,
-    "today": true
+    "today": false
    },
-   null
+   {
+    "c": 3,
+    "day": 12,
+    "today": true
+   }
   ]
  ],
  "streak": {
-  "current": 13,
-  "longest": 13
+  "current": 14,
+  "longest": 14
  },
  "pins": [
   {
