@@ -1,6 +1,6 @@
 {
- "key": "382bdadc",
- "stars": 69,
+ "key": "c195b570",
+ "stars": 70,
  "contributions": 1752,
  "repos": 37,
  "followers": 15,
@@ -166,7 +166,7 @@
    "url": "https://github.com/f1shyondrugs/metis",
    "text": "A private, self-hosted workspace for AI agents with tools, memory, browser control, MCP servers and multi-provider support.",
    "fork": false,
-   "stars": 13,
+   "stars": 14,
    "language": "TypeScript",
    "topics": [
     "ai",
@@ -235,7 +235,7 @@
    "url": "https://github.com/f1shyondrugs/metis",
    "text": "A private, self-hosted workspace for AI agents with tools, memory, browser control, MCP servers and multi-provider support.",
    "fork": false,
-   "stars": 13,
+   "stars": 14,
    "language": "TypeScript",
    "topics": [
     "ai",
