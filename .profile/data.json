@@ -1,7 +1,7 @@
 {
- "key": "a08b2d38",
- "stars": 72,
- "contributions": 1909,
+ "key": "a1755010",
+ "stars": 73,
+ "contributions": 1916,
  "repos": 38,
  "followers": 16,
  "languages": [
@@ -111,7 +111,7 @@
   ],
   [
    {
-    "c": 19,
+    "c": 26,
     "day": 13,
     "today": true
    },
@@ -298,6 +298,15 @@
    "fork": false,
    "stars": 2,
    "language": "Python",
+   "topics": []
+  },
+  {
+   "name": "osu-reviewer",
+   "url": "https://github.com/f1shyondrugs/osu-reviewer",
+   "text": "See why you miss: replay walkthrough, progress, practice plan and live view for osu!lazer – Windows, Linux, macOS",
+   "fork": false,
+   "stars": 1,
+   "language": "JavaScript",
    "topics": []
   },
   {
@@ -496,15 +505,6 @@
    "fork": false,
    "stars": 1,
    "language": "Python",
-   "topics": []
-  },
-  {
-   "name": "osu-reviewer",
-   "url": "https://github.com/f1shyondrugs/osu-reviewer",
-   "text": "osu! Trainer: live beatmap view on a 2nd monitor / overlay + replay analysis (overflick, timing, slider breaks)",
-   "fork": false,
-   "stars": 0,
-   "language": "JavaScript",
    "topics": []
   },
   {
