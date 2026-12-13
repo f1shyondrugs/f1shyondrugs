@@ -1,7 +1,7 @@
 {
- "key": "a1755010",
- "stars": 73,
- "contributions": 1916,
+ "key": "81228643",
+ "stars": 74,
+ "contributions": 1923,
  "repos": 38,
  "followers": 16,
  "languages": [
@@ -11,7 +11,7 @@
   ],
   [
    "JavaScript",
-   3267712
+   3285309
   ],
   [
    "Python",
@@ -23,7 +23,7 @@
   ],
   [
    "HTML",
-   488007
+   488753
   ],
   [
    "Java",
@@ -31,7 +31,7 @@
   ],
   [
    "CSS",
-   305844
+   306929
   ]
  ],
  "days": [
@@ -111,7 +111,7 @@
   ],
   [
    {
-    "c": 26,
+    "c": 33,
     "day": 13,
     "today": true
    },
@@ -292,21 +292,21 @@
    "topics": []
   },
   {
+   "name": "osu-reviewer",
+   "url": "https://github.com/f1shyondrugs/osu-reviewer",
+   "text": "See why you miss: replay walkthrough, progress, practice plan and live view for osu!lazer – Windows, Linux, macOS",
+   "fork": false,
+   "stars": 2,
+   "language": "JavaScript",
+   "topics": []
+  },
+  {
    "name": "advanced-twitch-bot",
    "url": "https://github.com/f1shyondrugs/advanced-twitch-bot",
    "text": "python3 twitch bot with MANY MANY features!",
    "fork": false,
    "stars": 2,
    "language": "Python",
-   "topics": []
-  },
-  {
-   "name": "osu-reviewer",
-   "url": "https://github.com/f1shyondrugs/osu-reviewer",
-   "text": "See why you miss: replay walkthrough, progress, practice plan and live view for osu!lazer – Windows, Linux, macOS",
-   "fork": false,
-   "stars": 1,
-   "language": "JavaScript",
    "topics": []
   },
   {
