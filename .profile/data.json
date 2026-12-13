@@ -1,7 +1,7 @@
 {
- "key": "b203d2ad",
+ "key": "ad88d94f",
  "stars": 74,
- "contributions": 1926,
+ "contributions": 1929,
  "repos": 38,
  "followers": 16,
  "languages": [
@@ -11,7 +11,7 @@
   ],
   [
    "JavaScript",
-   3291154
+   3294260
   ],
   [
    "Python",
@@ -31,7 +31,7 @@
   ],
   [
    "CSS",
-   306929
+   307618
   ]
  ],
  "days": [
@@ -111,7 +111,7 @@
   ],
   [
    {
-    "c": 36,
+    "c": 39,
     "day": 13,
     "today": true
    },
@@ -128,15 +128,6 @@
   "longest": 15
  },
  "pins": [
-  {
-   "name": "Pointer",
-   "url": "https://github.com/PointerIDE/Pointer",
-   "text": "A comprehensive development suite consisting of a modern code editor, community Discord bots, and a web presence - all built with React, TypeScript, Python, and Next.js.",
-   "fork": false,
-   "stars": 26,
-   "language": "TypeScript",
-   "topics": []
-  },
   {
    "name": "metis",
    "url": "https://github.com/f1shyondrugs/metis",
@@ -158,6 +149,15 @@
    ]
   },
   {
+   "name": "osu-reviewer",
+   "url": "https://github.com/f1shyondrugs/osu-reviewer",
+   "text": "See why you miss: replay walkthrough, progress, practice plan and live view for osu!lazer – Windows, Linux, macOS",
+   "fork": false,
+   "stars": 2,
+   "language": "JavaScript",
+   "topics": []
+  },
+  {
    "name": "BlueProtocol-Autofarm",
    "url": "https://github.com/f1shyondrugs/BlueProtocol-Autofarm",
    "text": "Autofarm for various things (for now only fishing lol)",
@@ -167,12 +167,12 @@
    "topics": []
   },
   {
-   "name": "ubuntufolio",
-   "url": "https://github.com/f1shyondrugs/ubuntufolio",
-   "text": "Portfolio in ubuntu style",
+   "name": "Pointer",
+   "url": "https://github.com/PointerIDE/Pointer",
+   "text": "A comprehensive development suite consisting of a modern code editor, community Discord bots, and a web presence - all built with React, TypeScript, Python, and Next.js.",
    "fork": false,
-   "stars": 5,
-   "language": "HTML",
+   "stars": 26,
+   "language": "TypeScript",
    "topics": []
   },
   {
