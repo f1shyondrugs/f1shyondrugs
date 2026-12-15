@@ -1,25 +1,23 @@
 {
   "version": 1,
   "login": "f1shyondrugs",
-  "seed": "#B36CFF",
+  "seed": "#808080",
   "seedFromAvatar": false,
-  "scheme": "tonalSpot",
+  "scheme": "monochrome",
   "motion": true,
   "iconFill": true,
   "order": [
     "hero",
     "socials",
-    "about",
+    "stats",
+    "streak",
     "projects",
     "stack",
     "wave",
-    "buttons",
-    "stats",
-    "streak"
+    "buttons"
   ],
   "hidden": [
-    "stats",
-    "streak"
+    "about"
   ],
   "hero": {
     "greeting": "Hi, I'm",
@@ -29,11 +27,11 @@
     "avatarShape": "cookie12",
     "chips": [
       {
-        "icon": "location_on",
+        "icon": "brand:oct-location",
         "label": "Hesse, Germany"
       },
       {
-        "icon": "code",
+        "icon": "brand:oct-code",
         "label": "Web · Apps · Games"
       }
     ]
@@ -42,19 +40,19 @@
     "title": "What I build",
     "items": [
       {
-        "icon": "hub",
+        "icon": "img:metis",
         "label": "Metis AI — agents, tools & self-hosted workspaces"
       },
       {
-        "icon": "sports_esports",
+        "icon": "img:lotb",
         "label": "LOTB — a Minecraft MMORPG in development"
       },
       {
-        "icon": "code",
+        "icon": "img:pointer",
         "label": "Pointer — a desktop editor for development workflows"
       },
       {
-        "icon": "brush",
+        "icon": "brand:oct-paintbrush",
         "label": "Creative automation, web experiences & game projects"
       }
     ]
@@ -213,7 +211,7 @@
         "title": "Metis AI",
         "url": "https://metis.f1shy312.com/",
         "text": "A self-hosted AI workspace with agents, tools, memory and browser control.",
-        "icon": "hub",
+        "icon": "img:metis",
         "tags": [
           "TypeScript",
           "AI"
@@ -225,7 +223,7 @@
         "title": "LOTB",
         "url": "https://www.lotb.net/",
         "text": "A Minecraft MMORPG in development, with custom classes, combat and progression.",
-        "icon": "sports_esports",
+        "icon": "img:lotb",
         "tags": [
           "Minecraft",
           "In development"
@@ -236,7 +234,7 @@
         "title": "Pointer",
         "url": "https://pointer.f1shy312.com/",
         "text": "A desktop code editor with Monaco, terminal tools and agent workflows.",
-        "icon": "code",
+        "icon": "img:pointer",
         "tags": [
           "TypeScript",
           "Electron"
@@ -248,7 +246,7 @@
         "title": "AutoCaptions",
         "url": "https://github.com/f1shyondrugs/After-Effects-AutoCaptions",
         "text": "Generate timed caption layers in After Effects with a local Whisper backend.",
-        "icon": "closed_caption",
+        "icon": "img:autocaptions",
         "tags": [
           "After Effects",
           "Whisper"
@@ -272,7 +270,7 @@
         "title": "Das_F1sHy312's Portfolio",
         "url": "https://f1shy312.com/",
         "text": "My personal website for projects, developer tools and motion design.",
-        "icon": "web",
+        "icon": "img:portfolio",
         "tags": [
           "Web",
           "Design"
@@ -301,7 +299,7 @@
   "socials": {
     "items": [
       {
-        "icon": "language",
+        "icon": "brand:oct-site",
         "url": "https://f1shy312.com/"
       },
       {
@@ -324,13 +322,13 @@
   "buttons": {
     "items": [
       {
-        "icon": "language",
+        "icon": "brand:oct-globe",
         "label": "My website",
         "url": "https://f1shy312.com/",
         "style": "filled"
       },
       {
-        "icon": "book_2",
+        "icon": "brand:oct-repo",
         "label": "All repositories",
         "url": "https://github.com/f1shyondrugs?tab=repositories",
         "style": "tonal"
