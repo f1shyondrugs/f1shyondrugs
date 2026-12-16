@@ -1,5 +1,5 @@
 {
- "key": "3287ada2",
+ "key": "ca857081",
  "stars": 75,
  "contributions": 1979,
  "repos": 38,
@@ -123,9 +123,13 @@
    {
     "c": 7,
     "day": 15,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 16,
     "today": true
    },
-   null,
    null,
    null,
    null
