@@ -1,7 +1,7 @@
 {
- "key": "d37d14c4",
+ "key": "263c17fb",
  "stars": 72,
- "contributions": 1985,
+ "contributions": 1986,
  "repos": 40,
  "followers": 16,
  "languages": [
@@ -136,7 +136,7 @@
     "today": false
    },
    {
-    "c": 3,
+    "c": 4,
     "day": 18,
     "today": true
    },
@@ -560,8 +560,8 @@
    "topics": []
   },
   {
-   "name": "cs2",
-   "url": "https://github.com/f1shyondrugs/cs2",
+   "name": "cs2-tradeup-calculator",
+   "url": "https://github.com/f1shyondrugs/cs2-tradeup-calculator",
    "text": "",
    "fork": false,
    "stars": 0,
