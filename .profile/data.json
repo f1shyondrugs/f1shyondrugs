@@ -1,6 +1,6 @@
 {
- "key": "a937a",
- "stars": 73,
+ "key": "a32b4b28",
+ "stars": 77,
  "contributions": 1986,
  "repos": 40,
  "followers": 16,
@@ -316,6 +316,47 @@
    "topics": []
   },
   {
+   "name": "metis-discord-bots",
+   "url": "https://github.com/f1shyondrugs/metis-discord-bots",
+   "text": "Discord bots for the Metis community – invite tracking, Computer-Use styled welcome & boost cards, moderation & tickets",
+   "fork": false,
+   "stars": 1,
+   "language": "Python",
+   "topics": [
+    "discord-bot",
+    "discord-py",
+    "metis",
+    "python"
+   ]
+  },
+  {
+   "name": "metis-remote-client",
+   "url": "https://github.com/f1shyondrugs/metis-remote-client",
+   "text": "Metis AI Remote Client for Windows",
+   "fork": false,
+   "stars": 1,
+   "language": "JavaScript",
+   "topics": []
+  },
+  {
+   "name": "spotify-pink-rpc",
+   "url": "https://github.com/f1shyondrugs/spotify-pink-rpc",
+   "text": "Discord Custom RPC: Spotify now-playing with color-graded album covers",
+   "fork": false,
+   "stars": 1,
+   "language": "JavaScript",
+   "topics": []
+  },
+  {
+   "name": "cs2-tradeup-calculator",
+   "url": "https://github.com/f1shyondrugs/cs2-tradeup-calculator",
+   "text": "",
+   "fork": false,
+   "stars": 1,
+   "language": "TypeScript",
+   "topics": []
+  },
+  {
    "name": "HackClubSummerAutoVoting",
    "url": "https://github.com/f1shyondrugs/HackClubSummerAutoVoting",
    "text": "Automatically Votes for you via AI responses",
@@ -514,20 +555,6 @@
    "topics": []
   },
   {
-   "name": "metis-discord-bots",
-   "url": "https://github.com/f1shyondrugs/metis-discord-bots",
-   "text": "Discord bots for the Metis community – invite tracking, Computer-Use styled welcome & boost cards, moderation & tickets",
-   "fork": false,
-   "stars": 0,
-   "language": "Python",
-   "topics": [
-    "discord-bot",
-    "discord-py",
-    "metis",
-    "python"
-   ]
-  },
-  {
    "name": "jellyfin-desktop",
    "url": "https://github.com/f1shyondrugs/jellyfin-desktop",
    "text": "Jellyfin Desktop Client",
@@ -543,33 +570,6 @@
    "fork": false,
    "stars": 0,
    "language": "JavaScript",
-   "topics": []
-  },
-  {
-   "name": "metis-remote-client",
-   "url": "https://github.com/f1shyondrugs/metis-remote-client",
-   "text": "Metis AI Remote Client for Windows",
-   "fork": false,
-   "stars": 0,
-   "language": "JavaScript",
-   "topics": []
-  },
-  {
-   "name": "spotify-pink-rpc",
-   "url": "https://github.com/f1shyondrugs/spotify-pink-rpc",
-   "text": "Discord Custom RPC: Spotify now-playing with color-graded album covers",
-   "fork": false,
-   "stars": 0,
-   "language": "JavaScript",
-   "topics": []
-  },
-  {
-   "name": "cs2-tradeup-calculator",
-   "url": "https://github.com/f1shyondrugs/cs2-tradeup-calculator",
-   "text": "",
-   "fork": false,
-   "stars": 0,
-   "language": "TypeScript",
    "topics": []
   },
   {
