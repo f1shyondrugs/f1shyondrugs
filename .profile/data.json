@@ -1,5 +1,5 @@
 {
- "key": "ad5250e2",
+ "key": "3cfcb4bd",
  "stars": 77,
  "contributions": 2016,
  "repos": 40,
@@ -133,14 +133,18 @@
    {
     "c": 0,
     "day": 24,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 25,
     "today": true
    },
-   null,
    null
   ]
  ],
  "streak": {
-  "current": 4,
+  "current": 0,
   "longest": 18
  },
  "pins": [
